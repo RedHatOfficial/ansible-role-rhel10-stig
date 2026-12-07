@@ -46,7 +46,7 @@ var_password_hashing_algorithm_pam: sha512
 var_password_hashing_algorithm: SHA512
 var_smartcard_drivers: cac
 var_account_disable_post_pw_expiration: '35'
-var_accounts_maximum_age_login_defs: '60'
+var_accounts_maximum_age_login_defs: '180'
 var_accounts_minimum_age_login_defs: '1'
 var_password_pam_unix_rounds: '100000'
 var_accounts_fail_delay: '4'
@@ -106,7 +106,6 @@ DISA_STIG_RHEL_10_200010: true
 DISA_STIG_RHEL_10_200020: true
 DISA_STIG_RHEL_10_200030: true
 DISA_STIG_RHEL_10_200040: true
-DISA_STIG_RHEL_10_200050: true
 DISA_STIG_RHEL_10_200060: true
 DISA_STIG_RHEL_10_200070: true
 DISA_STIG_RHEL_10_200080: true
@@ -168,6 +167,7 @@ DISA_STIG_RHEL_10_300000: true
 DISA_STIG_RHEL_10_300010: true
 DISA_STIG_RHEL_10_300070: true
 DISA_STIG_RHEL_10_300080: true
+DISA_STIG_RHEL_10_300085: true
 DISA_STIG_RHEL_10_300090: true
 DISA_STIG_RHEL_10_400000: true
 DISA_STIG_RHEL_10_400005: true
@@ -202,6 +202,7 @@ DISA_STIG_RHEL_10_400150: true
 DISA_STIG_RHEL_10_400155: true
 DISA_STIG_RHEL_10_400160: true
 DISA_STIG_RHEL_10_400170: true
+DISA_STIG_RHEL_10_400175: true
 DISA_STIG_RHEL_10_400185: true
 DISA_STIG_RHEL_10_400190: true
 DISA_STIG_RHEL_10_400195: true
@@ -291,6 +292,7 @@ DISA_STIG_RHEL_10_500570: true
 DISA_STIG_RHEL_10_500580: true
 DISA_STIG_RHEL_10_500590: true
 DISA_STIG_RHEL_10_500600: true
+DISA_STIG_RHEL_10_500605: true
 DISA_STIG_RHEL_10_500610: true
 DISA_STIG_RHEL_10_500620: true
 DISA_STIG_RHEL_10_500630: true
@@ -597,6 +599,7 @@ audit_rules_privileged_commands_sudoedit: true
 audit_rules_privileged_commands_umount: true
 audit_rules_privileged_commands_unix_chkpwd: true
 audit_rules_privileged_commands_unix_update: true
+audit_rules_privileged_commands_useradd: true
 audit_rules_privileged_commands_userhelper: true
 audit_rules_privileged_commands_usermod: true
 audit_rules_sudoers: true
@@ -635,6 +638,7 @@ configure_bind_crypto_policy: true
 configure_crypto_policy: true
 configure_libreswan_crypto_policy: true
 configure_opensc_card_drivers: true
+configure_openssl_crypto_policy: true
 configure_strategy: true
 configure_usbguard_auditbackend: true
 coredump_disable_backtraces: true
@@ -726,6 +730,7 @@ file_owner_var_log_messages: true
 file_ownership_audit_configuration: true
 file_ownership_binary_dirs: true
 file_ownership_library_dirs: true
+file_ownership_var_log_audit_stig: true
 file_permission_user_init_files: true
 file_permissions_backup_etc_group: true
 file_permissions_backup_etc_gshadow: true
@@ -834,7 +839,6 @@ package_subscription_manager_installed: true
 package_sudo_installed: true
 package_telnet_server_removed: true
 package_tftp_removed: true
-package_tftp_server_removed: true
 package_tuned_removed: true
 package_unbound_removed: true
 package_usbguard_installed: true
